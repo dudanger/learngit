@@ -1,0 +1,78 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# 环境变量
+.env.local
+.env.*.local
+
+# 构建产物
+lib/
+
+# 测试覆盖率
+.nyc_output/
+
+# 操作系统
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.log
+*.tmp
+*.cache
+*.pid
+.history
+
+# 本地数据库 / 媒体
+*.sqlite
+*.db
+uploads/
+temp/
+
+# md
+This Proprietary Information and Inventi.md
+笔记.md
+README.md
+
+#  以下是原, 以上是补充, 不要动下面的
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# cursor
+.cursor/
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
