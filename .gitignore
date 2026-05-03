@@ -1,5 +1,8 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
+#依赖项
+node_modules/
+
 # 环境变量
 .env.local
 .env.*.local
