@@ -18,7 +18,7 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.LN18YDH_G_DEPLOY_TO_VPS }}
           script: |
-            cd /var/www/myap/learngit
+            cd /var/www/myapp/learngit
             git pull origin main
             npm ci --production
             pm2 reload myapp
