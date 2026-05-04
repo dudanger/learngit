@@ -16,7 +16,7 @@ jobs:
         with:
           host: ${{ secrets.SERVER_HOST }}
           username: ${{ secrets.SERVER_USER }}
-          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          key: ${{ secrets.LN18YDH_G_DEPLOY_TO_VPS }}
           script: |
             cd /var/www/myap/learngit
             git pull origin main
